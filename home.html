@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My travel agency web page</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 50px;
+    background:#0d6efd;
+    color:white;
+}
+nav a{
+    color:white;
+    margin-right:20px;
+    text-decoration:none;
+}
+.slider{
+    position:relative;
+    height:80vh;
+    overflow:hidden;
+}
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+}
+.about{
+    display:flex;
+    padding:60px;
+    gap:40px;
+}
+.about img{
+    width:400px;
+}
+.services, .customers{
+    padding:60px;
+    text-align:center;
+}
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+.card{
+    padding:30px;
+    width:200px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    border-radius:10px;
+}
+.card i{
+    font-size:40px;
+    margin-bottom:10px;
+    color:#0d6efd;
+}
+.customers img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+}
+footer{
+    background:#111;
+    color:white;
+    padding:40px;
+}
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+}
+.footer-content ul{
+    list-style:none;
+    padding:0;
+}
+.footer-content a{
+    color:white;
+    text-decoration:none;
+}
+.copy{
+    text-align:center;
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+<div>
+<a href="#">Home</a>
+<a href="#">About us</a>
+<a href="#">Services</a>
+</div>
+<div>
+<i class="fa fa-phone"></i> +252617546291
+<i class="fa fa-envelope"></i> myagn@test.com
+</div>
+</nav>
+
+<!-- Slider -->
+<div class="slider">
+<div class="slide" style="background-image:url('imgs/01.jpeg')">My travel agency</div>
+</div>
+
+<!-- About -->
+<section class="about">
+<div data-aos="fade-left">
+<p>
+LoremIt is a long established fact that a reader will be distracted by the readable content of a page...
+</p>
+</div>
+<div data-aos="fade-right">
+<img src="imgs/04.webp">
+</div>
+</section>
+
+<!-- Services -->
+<section class="services">
+<h2 data-aos="fade-down">Our services</h2>
+<div class="cards">
+<div class="card"><i class="fa fa-passport"></i><h4>Passport applications</h4></div>
+<div class="card"><i class="fa fa-file"></i><h4>Visa documents</h4></div>
+<div class="card"><i class="fa fa-plane"></i><h4>Flight booking</h4></div>
+<div class="card"><i class="fa fa-bus"></i><h4>Local trips</h4></div>
+<div class="card"><i class="fa fa-box"></i><h4>Cargo and shipping</h4></div>
+</div>
+</section>
+
+<!-- Customers -->
+<section class="customers">
+<h2 data-aos="fade-up">What our customers say</h2>
+<div class="cards">
+<div class="card">
+<img src="imgs/p/01.jpg">
+<p>Someone1</p>
+</div>
+<div class="card">
+<img src="imgs/p/02.jpg">
+<p>Someone2</p>
+</div>
+<div class="card">
+<img src="imgs/p/03.jpg">
+<p>Someone3</p>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="footer-content">
+<div>
+<p>LoremIt is a long established fact that a reader will be distracted...</p>
+</div>
+<div>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About us</a></li>
+<li><a href="#">Services</a></li>
+</ul>
+</div>
+<div>
+<p><i class="fa fa-phone"></i> +252617546291</p>
+<p><i class="fa fa-envelope"></i> myagn@test.com</p>
+</div>
+</div>
+<div class="copy">
+All copyrights reserved © 2026
+</div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
